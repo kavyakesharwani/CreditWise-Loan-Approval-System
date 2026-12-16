@@ -10,7 +10,7 @@ e) Naive Bayes
 f) k - Nearest Neighbors
 g) Gradient Boosting Machine
 
-**Data Attributes**
+**Data Attributes and functions**
 1.Loan_ID
 2.Gender
 3.Married
